@@ -9,7 +9,13 @@ A coherence-aware task mapping framework that infers inter-task dependencies fro
 #How to use it
 -------------------------------------------------------------------------------------------------------------
 
-NA
+CoTM is implemented and executed within the gem5 environment. Therefore, the entire task_mapping directory must be placed under gem5/configs/ before execution.
+
+To run CoTM, navigate to the graph_build directory and execute:
+
+python task_mapping.py
+
+The script can then be executed directly within the gem5 environment. You can modify the system configurations in runner.py to adapt the CoTM to different system configurations.
 
 
 #Results
