@@ -34,17 +34,9 @@ Copyright (c) HP-NTU Digital Manufacturing Corporate Lab, Nanyang Technological 
 
 If you find our model helps your research, please consider citing it: 
 
-```bib
-@misc{xiong2026mappinggraphslearningcoherence,
-      title={Mapping Without Graphs: Learning Coherence Traffic for Task Placement}, 
-      author={Guochu Xiong and Tianrui Ma and Weichen Liu},
-      year={2026},
-      eprint={2607.18879},
-      archivePrefix={arXiv},
-      primaryClass={cs.DC},
-      url={https://arxiv.org/abs/2607.18879}, 
-}
-```
+Guochu Xiong, Tianrui Ma, and Weichen Liu. 2026. Mapping Without Graphs: Learning Coherence Traffic for Task Placement.
+In IEEE/ACM International Conference on Computer-Aided Design (ICCAD '26), November 08–12, 2026, San Jose, CA, USA. ACM, New York, NY, USA, 9 pages. https://doi.org/10.1145/3831252.3834103
+
 Contributors: Guochu Xiong, Tianrui Ma and Weichen Liu.
 
 If you have any comments, questions, or suggestions please create an issue on github or contact us via email.
