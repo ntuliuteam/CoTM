@@ -17,6 +17,8 @@ python task_mapping.py
 
 The script can then be executed directly within the gem5 environment. You can modify the system configurations in runner.py to adapt the CoTM to different system configurations.
 
+CoTM uses CCTA (https://github.com/ntuliuteam/CCTA) to extract cache-coherence metrics during runtime, which are then incorporated into the task mapping process. Please ensure that CCTA is installed and properly configured before running CoTM.
+
 
 #Results
 -------------------------------------------------------------------------------------------------------------
