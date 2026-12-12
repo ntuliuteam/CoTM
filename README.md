@@ -3,7 +3,7 @@
 A coherence-aware task mapping framework that infers inter-task dependencies from runtime cache coherence behavior and system-level performance metrics. It leverages the inferred dependencies to guide task placement through a combination of dependency-aware modeling, greedy mapping, and multi-start optimization, iteratively refining task-to-core assignments to reduce coherence overhead and NoC communication costs.
 
 <div align="center">
-  <img src="docs/construction_1.jpg" alt="workflow" width="600"/>
+  <img src="docs/new_mapping_workflow_2.jpg" alt="workflow" width="600"/>
 </div>
 
 #How to use it
