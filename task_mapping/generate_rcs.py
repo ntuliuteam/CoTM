@@ -12,7 +12,7 @@ def generate_rcs(num_tasks, num_cores, task_core_mapping, iteration):
         # Write the script line by line
         f.write("#!/bin/sh\n\n")
         f.write(f"# Optimized rcS script for task mapping - Iteration {iteration}\n\n")
-        f.write(f"export IM_CONCURRENCY=4 \n")    
+        f.write(f"export IM_CONCURRENCY=16 \n")    
         f.write("cd /parsec/install/bin\n\n")
         
         # Prepare the system
@@ -22,7 +22,7 @@ def generate_rcs(num_tasks, num_cores, task_core_mapping, iteration):
 
         # Assign tasks to cores using taskset
         for task_id, core in task_core_mapping.items():
-            f.write(f"/sbin/m5 pin {core} ./canneal 4 15000 2000 /parsec/install/inputs/canneal/400000_division65_part{task_id}.nets 128 &\n")
+            f.write(f"/sbin/m5 pin {core} ./canneal 16 15000 2000 /parsec/install/inputs/canneal/400000_division65_part{task_id}.nets 128 &\n")
 
         # Wait for all tasks to finish
         f.write("\nwait\n\n")
