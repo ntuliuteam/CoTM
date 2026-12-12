@@ -32,6 +32,7 @@ Copyright (c) HP-NTU Digital Manufacturing Corporate Lab, Nanyang Technological 
 
 If you find our model helps your research, please consider citing it: 
 
+```bib
 @misc{xiong2026mappinggraphslearningcoherence,
       title={Mapping Without Graphs: Learning Coherence Traffic for Task Placement}, 
       author={Guochu Xiong and Tianrui Ma and Weichen Liu},
@@ -41,7 +42,7 @@ If you find our model helps your research, please consider citing it:
       primaryClass={cs.DC},
       url={https://arxiv.org/abs/2607.18879}, 
 }
-
+```
 Contributors: Guochu Xiong, Tianrui Ma and Weichen Liu.
 
 If you have any comments, questions, or suggestions please create an issue on github or contact us via email.
