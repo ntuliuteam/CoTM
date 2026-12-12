@@ -10,8 +10,8 @@ import random
 # Placeholders for your environment-specific scripts:
 # ---------------------------------------------------------------------------
 from extract_coherence_stats import parse_stats          # Should return {core_id -> core_features} or (cores, core_features)
-from runner_canneal import ICN_env                               # Function that runs gem5 with a given rcS
-from generate_canneal_rcs import generate_rcs               # Generates rcS script from task->core mapping
+from runner import ICN_env                               # Function that runs gem5 with a given rcS
+from generate_rcs import generate_rcs               # Generates rcS script from task->core mapping
 from plot_results import save_progress_to_csv, plot_optimization_progress
 from extract_network_stats import parse_performance_stats, save_performance_to_csv
 
@@ -22,17 +22,15 @@ from extract_network_stats import parse_performance_stats, save_performance_to_c
 MAX_ITERATIONS = 10
 CONVERGENCE_THRESHOLD = 0.03
 
-#parse_stats_path = "/data/guochu/gem5/3paper/16c/coherence-aware/add_NoC_metrcis/canneal/stats.txt"
-#CSV_OUTPUT_PATH = "/home/guochu/gem5/output/task_mapping/Tables/16c/coherence-aware/add_NoC_metrcis/canneal"
 
-parse_stats_path = "/data/guochu/gem5/3paper/16c/coherence-aware/refined/penalty_3/canneal/stats.txt"
-CSV_OUTPUT_PATH = "/home/guochu/gem5/output/task_mapping/Tables/16c/coherence-aware/refined/penalty_3/canneal"
+parse_stats_path = "/data/guochu/gem5/3paper/16c/coherence-aware/stats.txt"
+CSV_OUTPUT_PATH = "/home/guochu/gem5/output/task_mapping/Tables/16c/coherence-aware/"
 
 
 os.makedirs(CSV_OUTPUT_PATH, exist_ok=True)
 
-#PERFORMANCE_OUTPUT_DIR = "/home/guochu/gem5/output/task_mapping/Tables/16c/coherence-aware/add_NoC_metrcis/canneal"
-PERFORMANCE_OUTPUT_DIR = "/home/guochu/gem5/output/task_mapping/Tables/16c/coherence-aware/refined/penalty_3/canneal"
+
+PERFORMANCE_OUTPUT_DIR = "/home/guochu/gem5/output/task_mapping/Tables/16c/coherence-aware/"
 os.makedirs(PERFORMANCE_OUTPUT_DIR, exist_ok=True)
 
 num_cores = 16
@@ -405,8 +403,8 @@ def main():
         previous_penalty_score = total_penalty
 
     # Finally plot, add ignore_system
-    #parse_stats(parse_stats_path, num_cores, output_file="/home/guochu/gem5/output/task_mapping/Tables/16c/coherence-aware/add_NoC_metrcis/coherence_metrics.txt")
-    parse_stats(parse_stats_path, num_cores, output_file="/home/guochu/gem5/output/task_mapping/Tables/16c/coherence-aware/refined/penalty_3/canneal/coherence_metrics.txt")
+    
+    parse_stats(parse_stats_path, num_cores, output_file="/home/guochu/gem5/output/task_mapping/Tables/16c/coherence-aware/coherence_metrics.txt")
     plot_optimization_progress(iteration_stats, 'task_mapping_progress.jpg')
 
 if __name__ == "__main__":
